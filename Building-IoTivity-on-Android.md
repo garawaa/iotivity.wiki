@@ -85,35 +85,35 @@ To resolve any proxy issues, please refer to [gradle user guide](https://docs.gr
 ### To build and install the sample execute the following command:
 
 ### Method 1
-
+```
 ./gradlew installDebug
-
+```
 ### Method 2
-
+```
 ./gradlew assembleDebug
-
+```
 ### To install the APK:
-
-* cd app/build/outputs/apk
-* adb install app-armeabi-debug.apk
-
+```
+cd app/build/outputs/apk
+adb install app-armeabi-debug.apk
+```
 ## The client sample is located in android_simple_client/SimpleClient. 
 
 ### To build and install the sample execute the following command:
 
 ### Method 1
-
+```
 ./gradlew installDebug
-
+```
 ### Method 2
-
+```
 ./gradlew assembleDebug
-
+```
 ### To install the APK:
-
-* cd app/build/outputs/apk
-* adb install app-armeabi-debug.apk
-
+```
+cd app/build/outputs/apk
+adb install app-armeabi-debug.apk
+```
 ### Building your own Android Applications
 
 The included sample apps were built using Android API 23. When creating your new Android project, a different API level may be chosen.
