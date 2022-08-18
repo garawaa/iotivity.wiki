@@ -49,7 +49,7 @@ Note: running make_standalone_toolchain.py may print a WARNING stating that it i
 
 ### Install [Android Studio](https://developer.android.com/studio) (optional)
 
-Compile IoTivity
+## Compile IoTivity
 
 The build must be run from /port/android/.
 
@@ -62,13 +62,15 @@ make NDK_HOME=/opt/android-ndk ANDROID_API=23
 You would pass additional options to make as described in the Linux build instructions.
 
 For e.g.:
-
+```
 make NDK_HOME=~/android-arm-23 ANDROID_API=23 IPV4=1 DEBUG=1
+```
 A successful build would copy the library files (*.so and *.jar) into directories containing the Android sample apps.
 
 When developing your own project, you would need to manually copy the libraries from /swig/iotivity-lite-java/libs to the appropriate location in your project's directory structure.
 
-Building and running the sample apps[Permalink](https://iotivity.org/build_android/#building-and-running-the-sample-apps)
+## Building and running the sample apps
+
 All sample apps have the default out of the box behavior of IoTivity, which means they are are not onboarded or provisioned. The default security will prevent the samples from communicating with one another until onboarding and provisioning has been completed. Visit the [Getting Started](https://iotivity.org/getting-started) page for basic Onboarding and Provisioning instructions using IoTivity’s sample Onboarding tool.
 
 ### A sample server and client can be found in /swig/apps//.
