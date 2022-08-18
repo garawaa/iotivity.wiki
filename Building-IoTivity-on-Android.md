@@ -61,7 +61,7 @@ make NDK_HOME=/opt/android-ndk ANDROID_API=23
 
 You would pass additional options to make as described in the Linux build instructions.
 
-For e.g.:
+For example:
 ```
 make NDK_HOME=~/android-arm-23 ANDROID_API=23 IPV4=1 DEBUG=1
 ```
