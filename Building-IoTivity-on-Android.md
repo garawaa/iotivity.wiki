@@ -97,7 +97,8 @@ The client sample is located in android_simple_client/SimpleClient. To build and
 * cd app/build/outputs/apk
 * adb install app-armeabi-debug.apk
 
-Building your own Android Applications[Permalink](https://iotivity.org/build_android/#building-your-own-android-applications)
+### Building your own Android Applications
+
 The included sample apps were built using Android API 23. When creating your new Android project, a different API level may be chosen.
 
 Also, in building these examples, the native code libraries were copied to specific directories in the project by the Makefile.
