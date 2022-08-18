@@ -15,7 +15,8 @@ The following instructions describe how to obtain and run the Android developer 
 These may be brought by installing the following packages on Ubuntu Linux:
 
 sudo apt-get install git make openjdk-8-jdk swig
-Download the [Android SDK command line tools](https://developer.android.com/studio#downloads)[Permalink](https://iotivity.org/build_android/#download-the-android-sdk-command-line-tools)
+Download the [Android SDK command line tools](https://developer.android.com/studio#downloads)
+
 Run the sdkmanager found in the tools/bin directory to install the platform-tools and Android platform:
 
 ./sdkmanager "platform-tools" "platforms;android-23"
@@ -40,7 +41,9 @@ For example:
 Note: running make_standalone_toolchain.py may print a WARNING stating that it is no longer necessary. This is expected. However, at this time the make files expect the stand alone tool chain.
 
 Install [Android Studio](https://developer.android.com/studio) (optional)[Permalink](https://iotivity.org/build_android/#install-android-studio-optional)
-Compile IoTivity[Permalink](https://iotivity.org/build_android/#compile-iotivity)
+
+Compile IoTivity
+
 The build must be run from /port/android/.
 
 The Makefile uses the Android NDK that was installed above. You may either set ANDROID_API and ANDROID_BASE in the Makefile, or invoke make as follows:
@@ -58,14 +61,14 @@ When developing your own project, you would need to manually copy the libraries 
 Building and running the sample apps[Permalink](https://iotivity.org/build_android/#building-and-running-the-sample-apps)
 All sample apps have the default out of the box behavior of IoTivity, which means they are are not onboarded or provisioned. The default security will prevent the samples from communicating with one another until onboarding and provisioning has been completed. Visit the [Getting Started](https://iotivity.org/getting-started) page for basic Onboarding and Provisioning instructions using IoTivity’s sample Onboarding tool.
 
-A sample server and client can be found in /swig/apps//.
+### A sample server and client can be found in /swig/apps//.
 
 You must use gradlew to build the Android application package (apk). Note that gradlew will require a local.properties to exist or ANDROID_HOME to be defined. An installation of Android Studio should create the local.properties file.
 
 export ANDROID_HOME=~/Android/sdk
 To resolve any proxy issues, please refer to [gradle user guide](https://docs.gradle.org/current/userguide/build_environment.html#sec:accessing_the_web_via_a_proxy).
 
-The server sample is located in android_simple_server/SimpleServer. 
+**The server sample** is located in android_simple_server/SimpleServer. 
 
 To build and install the sample execute the following command:
 
@@ -82,7 +85,7 @@ To build and install the sample execute the following command:
 * cd app/build/outputs/apk
 * adb install app-armeabi-debug.apk
 
-The client sample is located in android_simple_client/SimpleClient. To build and install the sample execute the following command:
+**The client sample** is located in android_simple_client/SimpleClient. To build and install the sample execute the following command:
 
 ### Method 1
 
