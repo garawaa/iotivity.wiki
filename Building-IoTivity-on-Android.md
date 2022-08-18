@@ -13,9 +13,9 @@ The following instructions describe how to obtain and run the Android developer 
 ### Install Dependencies
 
 These may be brought by installing the following packages on Ubuntu Linux:
-
+```
 sudo apt-get install git make openjdk-8-jdk swig
-
+```
 ### Download the [Android SDK command line tools](https://developer.android.com/studio#downloads)
 
 Run the sdkmanager found in the tools/bin directory to install the platform-tools and Android platform:
